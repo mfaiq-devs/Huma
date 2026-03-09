@@ -1,0 +1,7 @@
+{
+  "name": "Huma: Your Medical Mentor",
+  "description": "An advanced dual-mode AI chatbot designed for medical education, featuring role-play, mentorship, and diagnostic evaluation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
